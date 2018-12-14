@@ -48,3 +48,12 @@ Exmaple:
    // Should print colourful Mario in console.
 
 ```
+
+## Constructors
+
+```C#
+public Display() // Creates Display with default console size
+```
+```C#
+public Display(int width, int height) // Creates Display with given size. 
+```
