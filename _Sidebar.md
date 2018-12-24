@@ -1,4 +1,4 @@
-* [Home](https://github.com/Morasiu/Termgine/wiki)
+* [Home](Home)
 * API
-  * [Display](https://github.com/Morasiu/Termgine/wiki/Display)
+  * [Display](Display)
   * a
