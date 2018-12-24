@@ -11,7 +11,7 @@ public class Display
 
 `Display` is using `Content` and `ColorMask` from `CurrentScene` to draws everthing and color it with `ColorMask`. See `Colors`(Colors) for more information.
 
-## Statics
+## Static
 
 ### MaxHeight
 
@@ -125,7 +125,7 @@ public void AddScene(Scene scene)
 
 #### Paramters
 
-`*scene*` [`Scene`](Scene)
+*`scene`* [`Scene`](Scene)
 
 `Scene`, which will be added to `Scenes` list.
 
