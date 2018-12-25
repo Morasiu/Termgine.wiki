@@ -11,6 +11,8 @@ public class Display
 
 `Display` is using `Content` and `ColorMask` from `CurrentScene` to draws everthing and color it with `ColorMask`. See `Colors`(Colors) for more information.
 
+Resolution is measured in `chars`, since console window can only print ASCII symbols. 
+
 ## Static
 
 ### MaxHeight
