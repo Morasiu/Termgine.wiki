@@ -2,6 +2,7 @@
 * [Get Started](GetStarted)
 * [API](API)
   * [Display](Display)
+  * [GameObject](GameObject)
   * [Scene](Scene)
   * [Vector2](Vector2)
 * [FAQ](FAQ)
