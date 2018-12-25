@@ -21,6 +21,9 @@
 Note:
 > You can email me (morasiu2@gmail.com) and I'll feature your project in **README**
 
+### Demos 🎮
+
+Check our [Demos](https://github.com/Morasiu/Termgine/tree/master/Project/Demos)!
 ## Build your project
 
 1. Use `dotnet publish -c Release -r target_runtime` 
