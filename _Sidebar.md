@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Get Started](GetStarted)
 * [API](API)
   * [Display](Display)
   * [Scene](Scene)
