@@ -16,10 +16,10 @@
     </ItemGroup>
     ```
 4. Add `using Termgine` reference.
-5. Create something great 
+5. Create something great!
    
 Note:
-> You can email (morasiu2@gmail.com) me and I'll feature your project in **README**
+> You can email me (morasiu2@gmail.com) and I'll feature your project in **README**
 
 ## Build your project
 
@@ -27,6 +27,6 @@ Note:
    Exmaple `dotnet publish -c Release -r linux-x64`
 2. You will find your compiled files in
    `YourProjectDirectory/bin/Release/framework_version/target_runtime/publish/`
-3. You can now pack your game. Add some installtion script and publish it!
+3. You can now pack your game, add some installation script and publish it!
 
-> Feedback is welcome ;)s
+> Feedback is welcome ;)
