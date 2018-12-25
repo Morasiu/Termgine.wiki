@@ -1,5 +1,5 @@
 # FAQ
-## Why is it calles Termgine?
+## Why is it called Termgine?
 
 It's combination of "terminal" and "engine" so yeah...
 

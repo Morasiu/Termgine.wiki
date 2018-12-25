@@ -4,6 +4,8 @@ Termengine is cross-platform **game engine** written in `C#`.
 
 It's using `.Net Core` and `Console` class.
 
+> Note: It works better with Linux terminal emulator.
+
 Documentation in progress *beep* ...
 
 ## Get Started
