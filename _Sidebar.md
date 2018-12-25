@@ -1,4 +1,5 @@
 * [Home](Home)
 * [API](API)
   * [Display](Display)
+  * [Scene](Scene)
   * [Vector2](Vector2)
