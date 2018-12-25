@@ -155,3 +155,33 @@ public void Refresh()
 
 * `NullReferenceException` - throw, if `CurrentScene` is null.
 
+### ShowCursor()
+
+Show cursor in terminal window.
+
+```cs
+public void ShowCursor()
+```
+
+### HideCursor()
+
+Hide cursor in terminal window.
+
+```cs
+public void HideCursor()
+```
+
+### WaitForKey()
+
+Wait for input from player. Catches one key and didn't show it in terminal window.
+
+```cs
+public ConsoleKeyInfo WaitForKey()
+```
+
+#### Returns
+
+[`ConsoleKeyInfo`](https://docs.microsoft.com/en-us/dotnet/api/system.consolekeyinfo?view=netcore-2.2)
+
+Key pressed by player.
+
