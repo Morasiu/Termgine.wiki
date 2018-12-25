@@ -154,3 +154,4 @@ public void Refresh()
 #### Exceptions
 
 * `NullReferenceException` - throw, if `CurrentScene` is null.
+
