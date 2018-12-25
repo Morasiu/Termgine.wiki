@@ -65,4 +65,39 @@ Represents GameObject color mask in `string`, which ***should*** have same size 
 public string ColorMask { get; set; }
 ```
 
-// TODO Finish it
+### Width
+
+Represent width of `GameObject`. Width is equal to the longest line in `Content`.
+
+```cs
+public int Width { get; }
+```
+
+### Height
+
+Represents height of `GameObject`. Height is equal to the number of lines in `GameObject.Content`.
+
+```cs
+public int Height
+```
+
+## Methods
+
+### SetColor()
+
+Sets all `ColorMask` to given color.
+
+```cs
+public void SetColor(char color)
+```
+
+#### Paramters
+
+*`color`* `char`
+
+Color represented by char. Must be between 0 and 9;
+
+#### Exceptions
+
+* `ArgumentException` - throw, if `color` in not between 0 and 9
+
