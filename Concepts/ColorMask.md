@@ -77,11 +77,11 @@ Now it's time to color our Mario. We will use color masks. So each character we 
 And voilà. It's Mario!
 
 
-![Mario](Images/Mario.gif)
+![ERROR: MARIO GONE!](https://raw.githubusercontent.com/wiki/Morasiu/Termgine/Concepts/Images/Mario.gif)
 
 > It's the same Mario but displayed using diffrent terminal color profiles.
 > NOTE: Font is `Monospace`, because "pixels" look nice.
 
 1. How diffrent colors looks on linux `Konsole` (KDE Terminal emulator):
 
-![Colors](Images/Colors.gif)
+![Colors](https://raw.githubusercontent.com/wiki/Morasiu/Termgine/Concepts/Images/Colors.gif)
