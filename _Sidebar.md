@@ -5,4 +5,6 @@
   * [GameObject](GameObject)
   * [Scene](Scene)
   * [Vector2](Vector2)
+* [Concepts](Concepts)
+  * [ColorMask](ColorMask)
 * [FAQ](FAQ)
