@@ -4,7 +4,7 @@
 
 1. Create new console project.
    * You can use `dotnet new console`
-2. Download Termgine dll from [HERE](https://github.com/Morasiu/Termgine/releases).
+2. Download Termgine dll from [HERE](https://github.com/Morasiu/Termgine/releases/download/ALPHA/Termgine.dll).
 3. Add refrence to your console project.
    * Use Visual Studio or
    * Add this lines to `YourProject.csproj`
