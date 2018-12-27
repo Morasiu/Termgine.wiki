@@ -101,3 +101,9 @@ Color represented by char. Must be between 0 and 9;
 
 * `ArgumentException` - throw, if `color` in not between 0 and 9
 
+
+### Types of GameObjects
+
+* [`Border`](Border)
+* [`Label`](Label)
+* [`Image`](Image)
