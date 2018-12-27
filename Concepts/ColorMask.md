@@ -82,8 +82,9 @@ And voilà. It's Mario!
 > It's the same Mario but displayed using diffrent terminal color profiles.
 > NOTE: Font is `Monospace`, because "pixels" look nice.
 
-And the same Mario in Windows Command Line
-![ERROR: MARIO GONE!](https://raw.githubusercontent.com/wiki/Morasiu/Termgine/Concepts/Images/Mario_Win.png)
+And the same Mario in Windows Command Line:
+
+![ERROR: MARIO ON WINDOWS IS GONE!](https://raw.githubusercontent.com/wiki/Morasiu/Termgine/Concepts/Images/Mario_Win.PNG)
 
 
 1. How diffrent colors looks on linux `Konsole` (KDE Terminal emulator):
