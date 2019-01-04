@@ -9,5 +9,6 @@
 * [Concepts](Concepts)
   * [Char](Char)
   * [ColorMask](ColorMask)
+  * [Screen](Screen)
 * [FAQ](FAQ)
 * [Demos](Demos)

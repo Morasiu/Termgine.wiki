@@ -39,7 +39,9 @@ public GameObject(Vector2 position, string content, char color)
 
 ### Position
 
-Represents current `GameObject` position. It cannot be less that (0, 0)
+Represents current `GameObject` position. It cannot be less that (0, 0).
+
+> Position in equal to first [`char`](Char) position, so it's top left corner.
 
 ```cs
 public Vector2 Position { get; set; }
