@@ -28,8 +28,9 @@ Check our [Demos](https://github.com/Morasiu/Termgine/tree/master/Project/Demos)
 
 1. Use `dotnet publish -c Release -r target_runtime` 
    Exmaple `dotnet publish -c Release -r linux-x64`
-2. You will find your compiled files in
-   `YourProjectDirectory/bin/Release/framework_version/target_runtime/publish/`
+2. You will find your compiled binary files in
+   `YourProjectDirectory/bin/Release/framework_version/target_runtime/publish/`.
+> To run this game simply click on `YourProjectName` file or use command `./YourProjectName`.
 3. You can now pack your game, add some installation script and publish it!
 
 > Feedback is welcome ;)
