@@ -13,7 +13,7 @@ Documentation in progress *beep* ...
 * [Get Started](GetStarted)
 * [Demos](Demos)
 * [Trello](https://trello.com/b/1EpbQfUH/termgine)
-* [Gitter](https://gitter.im/Termgine)
+* [Discord](https://discordapp.com/invite/7BwJTcP)
 * [Console class](https://docs.microsoft.com/pl-pl/dotnet/api/system.console?view=netcore-2.2)
 
 ## Contact
